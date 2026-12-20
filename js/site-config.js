@@ -34,15 +34,16 @@ window.SITE = {
       "列传"
     ],
     [
-      "juan",
-      "卷"
+      "zh_extra",
+      "白话附编"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 1007 篇目录",
+  "catalogTitle": "共 496 卷 · 白话附编 511 篇",
   "readerTabLabel": "篇",
+  "zhExtra": 511,
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 1007,
+  "totalChapters": 496,
   "totalVolumes": 496,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "二十四史中卷帙最巨，志表最备。",
